@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Digital Marketing — Learning Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="topbar" class="topbar"></div>
+
+<div class="hero">
+  <div class="container">
+    <div class="eyebrow">Learn with RK · Digital Marketing and Consumer Behavior</div>
+    <h1>Digital Marketing, module by module.</h1>
+    <p>Work through each module as an interactive presentation, then deepen your reasoning with Socratic dialogues. Everything runs in your browser, including on your phone, and your progress is saved on your device.</p>
+  </div>
+</div>
+
+<main>
+  <div class="container">
+
+    <div class="section-head"><h2>Interactive presentations</h2><div class="rule"></div></div>
+    <div id="interList" class="quiz-list">
+      <div class="empty-note">Loading presentations…</div>
+    </div>
+
+    <div class="section-head"><h2>Socratic learning</h2><div class="rule"></div></div>
+    <div id="socList" class="quiz-list">
+      <div class="empty-note">Loading dialogues…</div>
+    </div>
+</div>
+</main>
+
+<footer>
+  <div class="container">Digital Marketing and Consumer Behavior - Rajakrishnan Manivel <a href="https://learnwithrk.blogspot.com/">https://learnwithrk.blogspot.com/</a></div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>
+QuizApp.renderTopbar();
+
+(async function loadInteractive() {
+  const listEl = document.getElementById("interList");
+  try {
+    const manifest = await (await fetch("interactive/manifest.json")).json();
+    if (!manifest.length) {
+      listEl.innerHTML = `<div class="empty-note">No presentations published yet — check back soon.</div>`;
+      return;
+    }
+    listEl.innerHTML = manifest.map((r) => `
+      <div class="quiz-card">
+        <div class="num">${QuizApp.escapeHtml((r.title.match(/^[\d.]+/) || [""])[0] || "—")}</div>
+        <div class="body">
+          <h3>${QuizApp.escapeHtml(r.title)}</h3>
+          <div class="meta">${r.subject ? QuizApp.escapeHtml(r.subject) + " · " : ""}${r.slideCount} slides · ${r.quizCount} mini quizzes</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="interactive.html?id=${encodeURIComponent(r.id)}">Open</a>
+        </div>
+      </div>
+    `).join("");
+  } catch (e) {
+    listEl.innerHTML = `<div class="empty-note">Couldn't load the presentation list (${QuizApp.escapeHtml(e.message)}).</div>`;
+  }
+})();
+
+(async function loadSocratic() {
+  const listEl = document.getElementById("socList");
+  try {
+    const manifest = await (await fetch("socratic/manifest.json")).json();
+    if (!manifest.length) {
+      listEl.innerHTML = `<div class="empty-note">No dialogues published yet — check back soon.</div>`;
+      return;
+    }
+    listEl.innerHTML = manifest.map((r) => `
+      <div class="quiz-card">
+        <div class="num">${QuizApp.escapeHtml((r.title.match(/^[\d.]+/) || [""])[0] || "—")}</div>
+        <div class="body">
+          <h3>${QuizApp.escapeHtml(r.title)}</h3>
+          <div class="meta">${r.subject ? QuizApp.escapeHtml(r.subject) + " · " : ""}${r.dialogueCount} dialogues · ${r.stepCount} guiding questions</div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="socratic.html?id=${encodeURIComponent(r.id)}">Start</a>
+        </div>
+      </div>
+    `).join("");
+  } catch (e) {
+    listEl.innerHTML = `<div class="empty-note">Couldn't load the dialogue list (${QuizApp.escapeHtml(e.message)}).</div>`;
+  }
+})();
+
+</script>
+</body>
+</html>
