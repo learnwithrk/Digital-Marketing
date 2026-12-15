@@ -1,0 +1,1064 @@
+{
+ "id": "3-digital-marketing-and-consumer-behavior",
+ "title": "3. Digital Marketing and Consumer Behavior",
+ "subtitle": "Module III: Artha-based branding, e-marketing, search, acquisition and retention, privacy, ROPO, ROBO, zero-party data, live commerce, text to buy and gamification",
+ "subject": "Digital Marketing",
+ "slides": [
+  {
+   "type": "bullets",
+   "title": "Learning outcomes",
+   "items": [
+    "Apply Artha-based principles to build an honest, trusted brand",
+    "Compare traditional marketing with e-marketing using the consumer decision journey",
+    "Plan e-advertising, e-branding, website and search engine strategies",
+    "Design customer acquisition and retention strategies",
+    "Evaluate consumer privacy issues, ROPO and ROBO behaviour, zero-party data, live commerce, text to buy and gamification"
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Start with a puzzle",
+   "q": "Why will a consumer buy from a brand she has never touched, in a shop she has never visited, from a person she has never met?",
+   "a": "Because trust is built through signals: reviews and ratings (social proof), a recognisable brand, secure payment, clear return policies and consistent experience. Digital marketing is largely the management of these trust signals. Consumer behaviour tells us which signals matter; Artha-based thinking tells us they must be honest."
+  },
+  {
+   "type": "cards",
+   "title": "Artha-based branding: Arthashastra ideas for brand builders",
+   "cards": [
+    [
+     "Fair weights, measures and prices",
+     "Truthful, verifiable claims; transparent pricing; no hidden charges."
+    ],
+    [
+     "Penalties for adulteration",
+     "Quality assurance, product guarantees and accountability for defects."
+    ],
+    [
+     "Yogakshema (welfare)",
+     "A brand purpose that serves customer well-being, not just sales."
+    ],
+    [
+     "Kosha (treasury)",
+     "Brand equity is a long-term asset; protect it from short-term tricks."
+    ],
+    [
+     "Mitra (allies)",
+     "Partners, creators and communities who vouch for the brand."
+    ],
+    [
+     "Gudhapurusha (informants)",
+     "Social listening and research to know customers and risks early."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Ethical versus manipulative branding online",
+   "cols": [
+    [
+     "Artha-aligned practice",
+     [
+      "Clear claims backed by evidence",
+      "Genuine reviews; disclosed sponsorships",
+      "Transparent total price at checkout",
+      "Easy cancellation and returns"
+     ]
+    ],
+    [
+     "Practices to avoid",
+     [
+      "Fake reviews and unlabelled promotions",
+      "Dark patterns: hidden fees, false urgency",
+      "Misleading before-and-after claims",
+      "Tracking users without informed consent"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: Artha-based branding",
+   "q": "Which action best reflects the Arthashastra principle of fair weights, measures and prices?",
+   "opts": [
+    "Showing the full price including all charges before payment",
+    "Using a countdown timer that resets every hour",
+    "Hiding the return policy in small print",
+    "Buying positive reviews"
+   ],
+   "ans": 0,
+   "exp": "Fair dealing means transparent, verifiable pricing and claims. The other options are dark patterns or deception."
+  },
+  {
+   "type": "table",
+   "title": "Traditional marketing versus e-marketing",
+   "head": [
+    "Dimension",
+    "Traditional marketing",
+    "e-Marketing"
+   ],
+   "rows": [
+    [
+     "Communication",
+     "One-way: TV, print, hoardings",
+     "Two-way, interactive, conversational"
+    ],
+    [
+     "Reach",
+     "Local or mass; costly to widen",
+     "Global; scalable by budget"
+    ],
+    [
+     "Targeting",
+     "Broad demographics",
+     "Behavioural, contextual, first-party and zero-party data"
+    ],
+    [
+     "Measurement",
+     "Slow, estimated surveys",
+     "Real-time dashboards and A/B tests"
+    ],
+    [
+     "Cost model",
+     "Large fixed spend, sunk cost",
+     "Flexible, pay per impression, click or action"
+    ],
+    [
+     "Personalisation",
+     "Limited",
+     "One-to-one, dynamic"
+    ],
+    [
+     "Consumer role",
+     "Audience",
+     "Participant and co-creator"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "The online consumer decision journey",
+   "steps": [
+    [
+     "Need recognition",
+     "Ad, post, search spike"
+    ],
+    [
+     "Information search",
+     "Search, videos, friends"
+    ],
+    [
+     "Evaluation",
+     "Reviews, comparison sites"
+    ],
+    [
+     "Purchase",
+     "Site, app or store"
+    ],
+    [
+     "Post-purchase",
+     "Use, review, advocacy"
+    ]
+   ],
+   "foot": "Online consumers loop between search and evaluation many times; the McKinsey consumer decision journey replaces the simple funnel with a loop."
+  },
+  {
+   "type": "cards",
+   "title": "Online marketing: the 5 Ss (Chaffey)",
+   "cards": [
+    [
+     "Sell",
+     "Grow sales through reach and conversion."
+    ],
+    [
+     "Serve",
+     "Add value: self-service, tools, content."
+    ],
+    [
+     "Speak",
+     "Dialogue with customers, social listening."
+    ],
+    [
+     "Save",
+     "Reduce costs: digital delivery, service automation."
+    ],
+    [
+     "Sizzle",
+     "Extend the brand experience online."
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: online marketing objectives",
+   "q": "In Chaffey's 5 Ss, which objective focuses on conversation and getting closer to customers?",
+   "opts": [
+    "Sell",
+    "Speak",
+    "Save",
+    "Sizzle"
+   ],
+   "ans": 1,
+   "exp": "Speak is about dialogue with customers through social media, forums and listening tools."
+  },
+  {
+   "type": "table",
+   "title": "e-Advertising formats and pricing models",
+   "head": [
+    "Format",
+    "Pricing model",
+    "Indian illustration"
+   ],
+   "rows": [
+    [
+     "Search ads",
+     "CPC: pay per click",
+     "Brands bidding for \"online sarees\""
+    ],
+    [
+     "Display ads",
+     "CPM: pay per thousand impressions",
+     "Banners on news sites and apps"
+    ],
+    [
+     "Social ads",
+     "CPM, CPC or CPA",
+     "Festival offers in Instagram feeds"
+    ],
+    [
+     "Video ads",
+     "CPV or CPM",
+     "YouTube and OTT ad breaks"
+    ],
+    [
+     "Native ads",
+     "Fixed fee or CPC",
+     "Sponsored articles"
+    ],
+    [
+     "Influencer ads",
+     "Fee per post or CPA via codes",
+     "Creator reviews of beauty products"
+    ],
+    [
+     "Email and messaging",
+     "Cost per send or per conversion",
+     "Order updates and offers"
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Interruption versus permission marketing",
+   "cols": [
+    [
+     "Interruptive (outbound)",
+     [
+      "Message pushed to everyone",
+      "Pop-ups and unskippable ads",
+      "Low relevance; ad-blocking risk",
+      "Fast reach"
+     ]
+    ],
+    [
+     "Permission (inbound)",
+     [
+      "Customer opts in (Godin, 1999)",
+      "Useful content and newsletters",
+      "High relevance and trust",
+      "Slower but cumulative"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Internet marketing trends shaping Indian consumers",
+   "cards": [
+    [
+     "Short video",
+     "Reels and shorts shape discovery and impulse interest."
+    ],
+    [
+     "Vernacular content",
+     "Tamil, Hindi, Telugu and other languages widen reach and trust."
+    ],
+    [
+     "Creator economy",
+     "Micro-influencers act as trusted peers."
+    ],
+    [
+     "AI personalisation",
+     "Recommendations, chatbots and dynamic creatives."
+    ],
+    [
+     "Voice and visual search",
+     "Spoken queries and image search on phones."
+    ],
+    [
+     "Social commerce",
+     "Browsing and buying inside one app, often via UPI."
+    ]
+   ]
+  },
+  {
+   "type": "case",
+   "title": "Mini case: a Coimbatore textile brand before Deepavali",
+   "story": "A family-owned cotton saree brand in Coimbatore sells mainly through two stores. Before Deepavali, it has a modest budget and wants to reach customers in other cities without losing its reputation for quality.",
+   "qa": [
+    [
+     "Which channels would you prioritise and why?",
+     "Start with a mobile-first website with a WhatsApp catalogue, Instagram and YouTube short videos in Tamil and English showing the weaving process, and a small search ad budget on high-intent keywords such as \"cotton sarees online\". Use influencers who genuinely use the product."
+    ],
+    [
+     "How would you apply Artha-based branding?",
+     "Be transparent on fabric, thread count and care; display authentic customer photos and reviews; state the return policy plainly; avoid fake discounts and countdown tricks. Honesty is the brand's long-term treasury."
+    ],
+    [
+     "How would you measure success?",
+     "Track visits, conversion rate, cost per acquisition, repeat purchase and review sentiment, not only likes."
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: advertising pricing",
+   "q": "An advertiser pays only when a user clicks the ad. This pricing model is called...",
+   "opts": [
+    "CPM",
+    "CPC",
+    "CPV",
+    "CPA"
+   ],
+   "ans": 1,
+   "exp": "CPC is cost per click; CPM is per thousand impressions; CPA is per action; CPV is per view."
+  },
+  {
+   "type": "flow",
+   "title": "The e-branding process",
+   "steps": [
+    [
+     "Define identity",
+     "Purpose, values, voice"
+    ],
+    [
+     "Build presence",
+     "Website, social handles, app"
+    ],
+    [
+     "Tell the story",
+     "Content, visuals, proof"
+    ],
+    [
+     "Engage the community",
+     "Replies, reviews, UGC"
+    ],
+    [
+     "Measure and refine",
+     "Awareness, sentiment, loyalty"
+    ]
+   ],
+   "foot": "Brand equity (Aaker; Keller) rests on awareness, associations, perceived quality and loyalty; each must be earned online."
+  },
+  {
+   "type": "cards",
+   "title": "e-Marketing strategies",
+   "cards": [
+    [
+     "Inbound marketing",
+     "Attract with useful content and search visibility."
+    ],
+    [
+     "Outbound marketing",
+     "Reach through ads and direct messages."
+    ],
+    [
+     "Content marketing",
+     "Educate and entertain to build trust before selling."
+    ],
+    [
+     "Omnichannel",
+     "Consistent experience across web, app, store and chat."
+    ],
+    [
+     "Influencer marketing",
+     "Borrow credibility from creators; disclose sponsorship."
+    ],
+    [
+     "Community building",
+     "Forums and groups create belonging and advocacy."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Brand identity versus brand image",
+   "cols": [
+    [
+     "Brand identity",
+     [
+      "What the firm intends to say",
+      "Name, logo, voice, promise",
+      "Controlled by the marketer"
+     ]
+    ],
+    [
+     "Brand image",
+     [
+      "What consumers actually believe",
+      "Formed by reviews, posts, service",
+      "Shaped by the community, not only by the firm"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: brand equity",
+   "q": "Which set correctly lists the main components of customer-based brand equity?",
+   "opts": [
+    "Awareness, associations, perceived quality, loyalty",
+    "Price, place, promotion, product",
+    "Click, impression, reach, view",
+    "Attention, interest, desire, action"
+   ],
+   "ans": 0,
+   "exp": "Aaker and Keller describe brand equity through awareness, associations, perceived quality and loyalty."
+  },
+  {
+   "type": "flow",
+   "title": "Website development for e-commerce",
+   "steps": [
+    [
+     "Plan",
+     "Goals, audience, domain, platform"
+    ],
+    [
+     "Design",
+     "Mobile-first user experience"
+    ],
+    [
+     "Build",
+     "Catalogue, search, cart, checkout"
+    ],
+    [
+     "Secure and integrate",
+     "HTTPS, UPI, cards, COD, logistics"
+    ],
+    [
+     "Launch and optimise",
+     "SEO, analytics, A/B testing"
+    ]
+   ],
+   "foot": "In India most visits are on phones; speed on low bandwidth and vernacular support are conversion factors."
+  },
+  {
+   "type": "cards",
+   "title": "Conversion essentials: why each feature matters",
+   "cards": [
+    [
+     "Fast mobile pages",
+     "Delay raises abandonment; cognitive load rises."
+    ],
+    [
+     "Search and filters",
+     "Reduces effort; helps comparison."
+    ],
+    [
+     "Trust signals",
+     "Reviews, ratings and secure badges reduce perceived risk."
+    ],
+    [
+     "Transparent checkout",
+     "No surprise charges; guest checkout; UPI options."
+    ],
+    [
+     "Clear policies",
+     "Returns and delivery details lower purchase anxiety."
+    ],
+    [
+     "Order tracking and support",
+     "Confidence after purchase leads to repeat buying."
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "Cart abandonment",
+   "q": "Many shoppers add items to the cart and leave without paying. List possible causes and say which you would fix first.",
+   "a": "Common causes: unexpected delivery or tax charges, forced account creation, long or insecure-feeling checkout, slow pages, limited payment options and lack of trust. Fix first what is most frequent and cheapest to change, usually surprise costs and checkout friction, then test with analytics and A/B tests."
+  },
+  {
+   "type": "table",
+   "title": "Website metrics every marketer should read",
+   "head": [
+    "Metric",
+    "What it tells you"
+   ],
+   "rows": [
+    [
+     "Bounce rate",
+     "Visitors leaving after one page: relevance or speed problem"
+    ],
+    [
+     "Conversion rate",
+     "Share of visitors who buy or act"
+    ],
+    [
+     "Cart abandonment",
+     "Friction or trust problem in checkout"
+    ],
+    [
+     "Average order value",
+     "Basket size and cross-selling success"
+    ],
+    [
+     "Traffic sources",
+     "Which channels bring valuable visitors"
+    ],
+    [
+     "Customer acquisition cost",
+     "Cost to win a new customer"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "How a search engine works",
+   "steps": [
+    [
+     "Crawl",
+     "Bots discover pages"
+    ],
+    [
+     "Index",
+     "Content is stored and understood"
+    ],
+    [
+     "Interpret the query",
+     "Intent and context"
+    ],
+    [
+     "Rank",
+     "Relevance, quality, usability"
+    ],
+    [
+     "Display",
+     "Results page and features"
+    ]
+   ],
+   "foot": "Marketers earn visibility through SEO and buy it through SEM."
+  },
+  {
+   "type": "compare",
+   "title": "SEO versus SEM",
+   "cols": [
+    [
+     "SEO (organic)",
+     [
+      "Quality content and relevant keywords",
+      "Fast, mobile-friendly, secure site",
+      "Backlinks and reputation",
+      "Slow to build; compounding value"
+     ]
+    ],
+    [
+     "SEM (paid)",
+     [
+      "Pay-per-click search ads",
+      "Immediate visibility",
+      "Control through bids and budget",
+      "Stops when spend stops"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Search intent: what the consumer really wants",
+   "cards": [
+    [
+     "Informational",
+     "\"How to choose a laptop\": educate and build trust."
+    ],
+    [
+     "Navigational",
+     "\"Brand site login\": make the brand easy to find."
+    ],
+    [
+     "Commercial investigation",
+     "\"Best laptop under budget\": comparisons and reviews."
+    ],
+    [
+     "Transactional",
+     "\"Buy laptop online\": clear offer and fast checkout."
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: search",
+   "q": "A shopper searches \"buy running shoes online\". This query shows primarily which intent?",
+   "opts": [
+    "Informational",
+    "Navigational",
+    "Transactional",
+    "None"
+   ],
+   "ans": 2,
+   "exp": "Words like buy signal transactional intent: the user is ready to purchase."
+  },
+  {
+   "type": "flow",
+   "title": "The acquisition funnel and the customer journey",
+   "steps": [
+    [
+     "Awareness",
+     "Ads, search, social"
+    ],
+    [
+     "Interest",
+     "Content and demos"
+    ],
+    [
+     "Consideration",
+     "Reviews and comparison"
+    ],
+    [
+     "Purchase",
+     "Offer and checkout"
+    ],
+    [
+     "Loyalty and advocacy",
+     "Repeat and referral"
+    ]
+   ],
+   "foot": "Acquisition fills the top of the funnel; retention turns buyers into repeat customers and advocates."
+  },
+  {
+   "type": "compare",
+   "title": "Acquisition versus retention",
+   "cols": [
+    [
+     "Acquisition",
+     [
+      "Search and social ads",
+      "Referral and affiliate offers",
+      "Influencer partnerships",
+      "First-purchase incentives",
+      "Cost per acquisition is the key worry"
+     ]
+    ],
+    [
+     "Retention",
+     [
+      "Loyalty programmes and tiers",
+      "Personalised communication",
+      "Reliable service and returns",
+      "Subscriptions and community",
+      "Lifetime value is the key goal"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Retention levers and the psychology behind them",
+   "cards": [
+    [
+     "Loyalty points",
+     "Endowed progress and reward anticipation."
+    ],
+    [
+     "Tiers and status",
+     "Status motivation and goal gradient."
+    ],
+    [
+     "Subscriptions",
+     "Convenience and habit formation."
+    ],
+    [
+     "Personalised messages",
+     "Relevance and feeling recognised."
+    ],
+    [
+     "Service recovery",
+     "A well-handled complaint can raise loyalty."
+    ],
+    [
+     "Referral rewards",
+     "Reciprocity and social proof."
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: retention",
+   "q": "Why is retention often more profitable than acquisition?",
+   "opts": [
+    "Existing customers usually cost less to serve and buy repeatedly",
+    "Retention needs no data",
+    "Acquisition is illegal",
+    "Loyal customers never complain"
+   ],
+   "ans": 0,
+   "exp": "Reichheld and Sasser showed that loyal customers tend to be more profitable over time; acquiring new customers is usually more costly."
+  },
+  {
+   "type": "cards",
+   "title": "Consumer privacy: DPDP Act, 2023 principles for marketers",
+   "cards": [
+    [
+     "Informed consent",
+     "Clear, specific, withdrawable permission."
+    ],
+    [
+     "Purpose limitation",
+     "Use data only for the stated purpose."
+    ],
+    [
+     "Data minimisation",
+     "Collect only what is needed."
+    ],
+    [
+     "Security safeguards",
+     "Protect data; report breaches as required."
+    ],
+    [
+     "Rights and grievance",
+     "Access, correction, erasure and a complaint channel."
+    ],
+    [
+     "Children's data",
+     "Verifiable parental consent; no tracking or targeted ads aimed at children (subject to notified exemptions)."
+    ]
+   ]
+  },
+  {
+   "type": "compare",
+   "title": "Personalisation versus privacy",
+   "cols": [
+    [
+     "Why consumers like personalisation",
+     [
+      "Relevant offers and saved effort",
+      "Faster discovery",
+      "Feeling recognised"
+     ]
+    ],
+    [
+     "Why they worry",
+     [
+      "Surveillance and profiling",
+      "Data breaches and misuse",
+      "Manipulation and price discrimination"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "think",
+   "title": "The privacy paradox",
+   "q": "Consumers say they care about privacy, yet often accept every cookie banner. Why does this happen, and what should marketers do?",
+   "a": "Convenience, habit, low understanding and weak alternatives drive acceptance despite concern (the privacy paradox). Marketers should not exploit it: use plain-language consent, minimal data, real choices and value exchange. Trust is a competitive advantage and the law expects genuine consent."
+  },
+  {
+   "type": "quiz",
+   "title": "Check: children and advertising",
+   "q": "Under India's DPDP Act, 2023, what is the position on targeted advertising directed at children?",
+   "opts": [
+    "It is prohibited, subject to any exemptions notified by the Government",
+    "It is encouraged",
+    "It needs no consent",
+    "It is allowed if the child clicks agree"
+   ],
+   "ans": 0,
+   "exp": "The Act bars tracking, behavioural monitoring and targeted advertising directed at children, subject to notified exemptions. Always check current rules."
+  },
+  {
+   "type": "table",
+   "title": "ROPO and ROBO: two cross-channel behaviours",
+   "head": [
+    "Pattern",
+    "Meaning",
+    "Indian illustration",
+    "Marketing response"
+   ],
+   "rows": [
+    [
+     "ROPO (webrooming)",
+     "Research online, purchase offline",
+     "Reading reviews of a phone online, then buying at a local store",
+     "Show store stock online, click-and-collect, local ads"
+    ],
+    [
+     "ROBO (showrooming)",
+     "Research offline, buy online (definition used in this syllabus)",
+     "Trying shoes in a shop and ordering online later",
+     "Price match, QR codes, in-store app, same-day delivery"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: ROPO",
+   "q": "A consumer reads online reviews of a mixer-grinder and then buys it at a nearby shop. This is...",
+   "opts": [
+    "ROPO",
+    "ROBO",
+    "Text to buy",
+    "Gamification"
+   ],
+   "ans": 0,
+   "exp": "Research Online, Purchase Offline is ROPO, also called webrooming. (Some authors use ROBO for the same pattern; always state your definition.)"
+  },
+  {
+   "type": "table",
+   "title": "Types of customer data",
+   "head": [
+    "Type",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Zero-party",
+     "Intentionally and proactively shared by the customer",
+     "Skin-type quiz, size and style preferences"
+    ],
+    [
+     "First-party",
+     "Collected from the firm's own interactions",
+     "Purchase history, app behaviour"
+    ],
+    [
+     "Second-party",
+     "Another firm's first-party data shared by agreement",
+     "Partner brand data under a contract"
+    ],
+    [
+     "Third-party",
+     "Collected by outside aggregators",
+     "Cookie-based audience segments"
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Collecting zero-party data responsibly",
+   "steps": [
+    [
+     "Ask",
+     "Quiz, poll or preference centre"
+    ],
+    [
+     "Offer value",
+     "Better recommendations or rewards"
+    ],
+    [
+     "Store with consent",
+     "Clear purpose and retention"
+    ],
+    [
+     "Personalise",
+     "Use only what was shared"
+    ],
+    [
+     "Let customers update",
+     "Edit or withdraw easily"
+    ]
+   ],
+   "foot": "Zero-party data is accurate and consent-based; it rebuilds trust as third-party cookies decline."
+  },
+  {
+   "type": "quiz",
+   "title": "Check: zero-party data",
+   "q": "Which is an example of zero-party data?",
+   "opts": [
+    "A customer completing a preference quiz about her skin type",
+    "Her past purchases",
+    "Cookies bought from a data broker",
+    "A partner's purchase list"
+   ],
+   "ans": 0,
+   "exp": "Zero-party data is intentionally shared by the customer, such as quiz answers and stated preferences."
+  },
+  {
+   "type": "compare",
+   "title": "Live stream shopping",
+   "cols": [
+    [
+     "Why it works (behavioural reasons)",
+     [
+      "Real-time questions reduce uncertainty",
+      "Social proof from other viewers",
+      "Scarcity: limited-time live offers (Cialdini)",
+      "Host builds a parasocial bond and trust"
+     ]
+    ],
+    [
+     "Risks and challenges",
+     [
+      "Impulse buying and high return rates",
+      "Unsubstantiated claims by hosts",
+      "Heavy logistics and production demands",
+      "Consent and data issues"
+     ]
+    ]
+   ]
+  },
+  {
+   "type": "flow",
+   "title": "Text to buy: conversational commerce",
+   "steps": [
+    [
+     "Customer receives a message",
+     "Offer or catalogue"
+    ],
+    [
+     "Replies with a keyword",
+     "Or taps a link"
+    ],
+    [
+     "Bot or agent confirms",
+     "Item, price, delivery"
+    ],
+    [
+     "Pays by UPI link",
+     "Secure payment"
+    ],
+    [
+     "Gets updates in the same chat",
+     "Support and re-order"
+    ]
+   ],
+   "foot": "Works on low bandwidth and in regional languages; consent and opt-out are essential."
+  },
+  {
+   "type": "table",
+   "title": "Gamification: elements, psychology and ethics",
+   "head": [
+    "Element",
+    "Psychological driver",
+    "Example",
+    "Ethical check"
+   ],
+   "rows": [
+    [
+     "Points",
+     "Competence and reward",
+     "Loyalty points",
+     "Avoid hidden expiry traps"
+    ],
+    [
+     "Badges and levels",
+     "Status and progress",
+     "Membership tiers",
+     "Be transparent about rules"
+    ],
+    [
+     "Leaderboards",
+     "Social comparison",
+     "Top referrer lists",
+     "Do not shame low performers"
+    ],
+    [
+     "Streaks and challenges",
+     "Habit and goal gradient",
+     "Daily check-in rewards",
+     "Avoid compulsive design"
+    ],
+    [
+     "Instant rewards",
+     "Surprise and delight",
+     "Scratch cards after payments",
+     "Do not nudge overspending"
+    ]
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Check: gamification",
+   "q": "According to Deterding et al., gamification is...",
+   "opts": [
+    "Use of game-design elements in non-game contexts",
+    "Playing video games at work",
+    "Selling games online",
+    "Sending discount coupons only"
+   ],
+   "ans": 0,
+   "exp": "Gamification applies game-design elements, such as points and badges, in non-game settings like marketing."
+  },
+  {
+   "type": "cards",
+   "title": "Glossary: flip to check",
+   "cards": [
+    [
+     "ROPO",
+     "Research Online, Purchase Offline (webrooming)."
+    ],
+    [
+     "ROBO",
+     "Research Offline, Buy Online (showrooming)."
+    ],
+    [
+     "Zero-party data",
+     "Data a customer intentionally shares."
+    ],
+    [
+     "Dark pattern",
+     "Design that tricks users into unintended choices."
+    ],
+    [
+     "SEO / SEM",
+     "Earned versus paid search visibility."
+    ],
+    [
+     "CAC / CLV",
+     "Cost to acquire a customer; value over the relationship."
+    ]
+   ]
+  },
+  {
+   "type": "bullets",
+   "title": "Summary",
+   "items": [
+    "Artha-based branding rests on honesty, quality and welfare",
+    "e-Marketing is interactive, measurable and personalised, and follows the online consumer journey",
+    "Search, content, website and ads work together to win intent",
+    "Retention and loyalty create lasting profit",
+    "Privacy and consent are the base of trust",
+    "ROPO and ROBO, zero-party data, live commerce, text to buy and gamification must be used ethically"
+   ]
+  },
+  {
+   "type": "refs",
+   "title": "References (1/2)",
+   "items": [
+    "Aaker, D. A. (1991). Managing brand equity. Free Press.",
+    "Broder, A. (2002). A taxonomy of web search. ACM SIGIR Forum, 36(2), 3-10.",
+    "Chaffey, D., & Ellis-Chadwick, F. (2019). Digital marketing: Strategy, implementation and practice (7th ed.). Pearson.",
+    "Cialdini, R. B. (2009). Influence: Science and practice (5th ed.). Pearson.",
+    "Court, D., Elzinga, D., Mulder, S., & Vetvik, O. J. (2009). The consumer decision journey. McKinsey Quarterly, June.",
+    "Deci, E. L., & Ryan, R. M. (2000). The \"what\" and \"why\" of goal pursuits. Psychological Inquiry, 11(4), 227-268.",
+    "Deterding, S., Dixon, D., Khaled, R., & Nacke, L. (2011). From game design elements to gamefulness: Defining gamification. Proceedings of MindTrek 2011, 9-15. ACM."
+   ]
+  },
+  {
+   "type": "refs",
+   "title": "References (2/2)",
+   "items": [
+    "Government of India. (2023). The Digital Personal Data Protection Act, 2023.",
+    "Government of India. (2020). The Consumer Protection (E-Commerce) Rules, 2020.",
+    "Kangle, R. P. (1986). The Kautilya Arthasastra (Parts I-III). Motilal Banarsidass.",
+    "Keller, K. L. (1993). Conceptualizing, measuring, and managing customer-based brand equity. Journal of Marketing, 57(1), 1-22.",
+    "Kotler, P., Keller, K. L., & Chernev, A. (2022). Marketing management (16th ed.). Pearson.",
+    "Kotler, P., Kartajaya, H., & Setiawan, I. (2021). Marketing 5.0: Technology for humanity. Wiley.",
+    "Lemon, K. N., & Verhoef, P. C. (2016). Understanding customer experience throughout the customer journey. Journal of Marketing, 80(6), 69-96.",
+    "Norberg, P. A., Horne, D. R., & Horne, D. A. (2007). The privacy paradox. Journal of Consumer Affairs, 41(1), 100-126.",
+    "Rangarajan, L. N. (1992). Kautilya: The Arthashastra. Penguin Books India.",
+    "Reichheld, F. F., & Sasser, W. E. (1990). Zero defections: Quality comes to services. Harvard Business Review, 68(5), 105-111.",
+    "Verhoef, P. C., Neslin, S. A., & Vroomen, B. (2007). Multichannel customer management: Understanding the research-shopper phenomenon. International Journal of Research in Marketing, 24(2), 129-148."
+   ]
+  }
+ ]
+}
