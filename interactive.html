@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Interactive Presentation — Digital Marketing and Consumer Behavior</title>
+<style>
+:root{--bg:#f2f6fc;--card:#fff;--ink:#1b2a41;--soft:#3b4a63;--line:#c9d5e8;--tint:#dce7f7;--blue:#1f4e8c;--green:#2a7f6f;--gtint:#e3f2ee;--red:#a4402f;--rtint:#f8e6e1;--shadow:0 1px 3px rgba(27,42,65,.10),0 8px 22px -12px rgba(27,42,65,.25)}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font-family:"Times New Roman",Times,serif;background:var(--bg);color:var(--ink);font-size:20px;line-height:1.45;display:flex;flex-direction:column;height:100dvh;overflow:hidden;-webkit-user-select:none;user-select:none}
+button{font-family:inherit;font-size:inherit;color:inherit}
+a{color:var(--blue)}
+header{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--card);border-bottom:1px solid var(--line)}
+header .t{flex:1;min-width:0;font-weight:700;font-size:.85em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center}
+.hb{background:none;border:1px solid var(--line);border-radius:8px;padding:5px 11px;cursor:pointer;font-size:.8em;text-decoration:none;color:var(--ink);white-space:nowrap}
+.hb:hover{background:var(--tint)}
+#bar{height:5px;background:var(--tint)}#bar i{display:block;height:100%;width:0;background:var(--blue);transition:width .25s}
+main{flex:1;overflow:auto;padding:22px 16px 10px}
+.slide{max-width:980px;margin:0 auto;animation:in .25s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+h1{font-size:2.1em;line-height:1.15;margin:.2em 0 .3em}
+h2{font-size:1.55em;margin:0 0 .6em;color:var(--blue)}
+.sub{color:var(--soft)}
+.rv{transition:opacity .3s,transform .3s}
+.rv.hid{opacity:0;transform:translateY(8px);pointer-events:none;position:absolute;visibility:hidden}
+ul.b{list-style:none;padding:0;margin:0}
+ul.b li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:0 0 10px;box-shadow:var(--shadow)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.col{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow)}
+.col h3{margin:0 0 .4em;font-size:1.1em;color:var(--green)}
+.col .li{margin:0 0 8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.flow{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+.step{flex:1 1 150px;background:var(--card);border:1px solid var(--blue);border-radius:12px;padding:10px 12px;text-align:center;box-shadow:var(--shadow)}
+.step .n{display:inline-block;width:1.7em;height:1.7em;line-height:1.7em;border-radius:50%;background:var(--tint);font-weight:700;font-size:.85em;margin-bottom:4px}
+.step b{display:block}.step small{color:var(--soft);font-size:.8em}
+.arrow{align-self:center;color:var(--blue);font-size:1.3em}
+.foot{margin-top:14px;background:var(--tint);border-radius:10px;padding:10px 14px}
+ul.refs li{font-size:.72em;padding:6px 12px;margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:.88em;box-shadow:var(--shadow)}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:var(--tint)}
+tr.rv.hid{display:none}
+.wrap{overflow-x:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.fc{perspective:900px;height:150px;cursor:pointer;outline:none}
+.fc .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.fc.flip .in{transform:rotateY(180deg)}
+.fc .f,.fc .bk{position:absolute;inset:0;backface-visibility:hidden;border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:var(--shadow);overflow:auto}
+.fc .f{background:var(--card);border:1px solid var(--blue);font-weight:700;font-size:1.05em}
+.fc .bk{background:var(--gtint);border:1px solid var(--green);transform:rotateY(180deg);font-size:.82em}
+.hint{color:var(--soft);font-size:.8em;margin-top:8px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;box-shadow:var(--shadow)}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;cursor:pointer}
+.opt:hover:not(:disabled){background:var(--tint)}
+.opt.ok{background:var(--gtint);border-color:var(--green)}.opt.no{background:var(--rtint);border-color:var(--red)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--tint)}
+.btn{background:var(--blue);color:#fff;border:0;border-radius:10px;padding:10px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.g{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.ans{margin-top:12px;background:var(--gtint);border:1px solid var(--green);border-radius:12px;padding:12px 16px}
+.tag{display:inline-block;background:var(--tint);border-radius:999px;padding:2px 12px;font-size:.7em;font-weight:700;color:var(--blue);margin-bottom:8px}
+footer{display:flex;align-items:center;gap:10px;padding:8px 14px;background:var(--card);border-top:1px solid var(--line)}
+footer .c{flex:1;text-align:center;font-size:.8em;color:var(--soft)}
+footer .btn{padding:9px 16px}
+#toc{position:fixed;inset:0;background:rgba(27,42,65,.45);display:none;z-index:9}
+#toc.open{display:block}
+#toc .p{position:absolute;right:0;top:0;bottom:0;width:min(380px,90vw);background:var(--card);padding:14px;overflow:auto}
+#toc a{display:block;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:.85em;cursor:pointer}
+#toc a:hover,#toc a.on{background:var(--tint)}
+.score{font-size:3em;font-weight:700;color:var(--blue)}
+@media(max-width:640px){body{font-size:17px}.two{grid-template-columns:1fr}h1{font-size:1.7em}.fc{height:170px}}
+</style>
+</head>
+<body>
+<header><a class="hb" href="index.html">&larr; All modules</a><div class="t" id="ttl">Interactive presentation</div><button class="hb" id="bToc" type="button">Slides &#9776;</button><button class="hb" id="bFs" type="button">Full screen</button></header>
+<div id="bar"><i></i></div>
+<main id="stage"><div class="slide"><p class="sub">Loading…</p></div></main>
+<footer><button class="btn g" id="bPrev" type="button">&larr; Back</button><div class="c" id="cnt"></div><button class="btn" id="bNext" type="button">Next &rarr;</button></footer>
+<div id="toc"><div class="p"><h2>Slides</h2><div id="tocList"></div></div></div>
+<script>
+(function(){
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const id=new URLSearchParams(location.search).get("id");
+const stage=document.getElementById("stage");
+let D=null,S=[],cur=0,step=0,total=0,results={};
+const R={
+title:(s)=>`<div class="slide"><span class="tag">${esc(D.subject||"")}</span><h1>${esc(D.title)}</h1><p class="sub">${esc(D.subtitle||"")}</p><p>Tap <b>Next</b> or press <b>&rarr;</b> to reveal points one by one. Flip the cards, answer the mini-quizzes and think before you reveal the model answers.</p></div>`,
+bullets:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><ul class="b">${s.items.map(i=>`<li class="rv">${esc(i)}</li>`).join("")}</ul></div>`,
+compare:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><div class="two">${s.cols.map(c=>`<div class="col"><h3>${esc(c[0])}</h3>${c[1].map(i=>`<div class="li rv">${esc(i)}</div>`).join("")}</div>`).join("")}</div></div>`,
+flow:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><div class="flow">${s.steps.map((p,i)=>`${i?'<div class="arrow rv">&rarr;</div>':''}<div class="step rv"><span class="n">${i+1}</span><b>${esc(p[0])}</b><small>${esc(p[1]||"")}</small></div>`).join("")}</div>${s.foot?`<div class="foot rv">${esc(s.foot)}</div>`:""}</div>`,
+cards:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><div class="cards">${s.cards.map(c=>`<div class="fc" tabindex="0" role="button" aria-label="Flip card"><div class="in"><div class="f">${esc(c[0])}</div><div class="bk">${esc(c[1])}</div></div></div>`).join("")}</div><p class="hint">Tap a card to flip it.</p></div>`,
+table:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><div class="wrap"><table><thead><tr>${s.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${s.rows.map(r=>`<tr class="rv">${r.map((c,j)=>`<td>${j?esc(c):"<b>"+esc(c)+"</b>"}</td>`).join("")}</tr>`).join("")}</tbody></table></div></div>`,
+think:(s)=>`<div class="slide"><span class="tag">Think first</span><h2>${esc(s.title)}</h2><div class="q"><p>${esc(s.q)}</p><p class="hint">Pause and answer in your own words, then reveal the model answer.</p></div><div class="ans rv"><b>Model answer.</b> ${esc(s.a)}</div></div>`,
+quiz:(s)=>`<div class="slide"><span class="tag">Mini quiz</span><h2>${esc(s.title||"Check your understanding")}</h2><div class="q"><p>${esc(s.q)}</p><div class="opts">${s.opts.map((o,i)=>`<button class="opt" data-i="${i}" type="button">${String.fromCharCode(65+i)}. ${esc(o)}</button>`).join("")}</div><div class="fb" id="fb" aria-live="polite" hidden></div></div></div>`,
+case:(s)=>`<div class="slide"><span class="tag">Mini case</span><h2>${esc(s.title)}</h2><div class="q"><p>${esc(s.story)}</p></div>${s.qa.map(x=>`<div class="ans rv"><b>${esc(x[0])}</b><br>${esc(x[1])}</div>`).join("")}</div>`,
+refs:(s)=>`<div class="slide"><h2>${esc(s.title)}</h2><ul class="b refs">${s.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul></div>`,
+final:()=>{const qs=S.map((s,i)=>s.type==="quiz"?i:-1).filter(i=>i>=0);const ok=qs.filter(i=>results[i]===true).length;
+return `<div class="slide"><span class="tag">Well done</span><h2>You have reached the end</h2>${qs.length?`<p>First-attempt score on the mini quizzes</p><div class="score">${ok} / ${qs.length}</div>`:""}<p>Continue with the <b>Socratic learning</b> dialogues for this module to deepen your reasoning, and review the references on the previous slides.</p><p><a class="btn" href="socratic.html?id=${encodeURIComponent(D.id)}">Start Socratic learning</a> <button class="btn g" id="again" type="button">Restart</button></p></div>`;}
+};
+function render(){
+  const s=S[cur];stage.innerHTML=(R[s.type]||R.bullets)(s);stage.scrollTop=0;
+  const rv=[...stage.querySelectorAll(".rv")];
+  if(s.type==="flow"){/* arrows reveal with the step after them */}
+  total=rv.length;
+  const apply=()=>rv.forEach((e,i)=>e.classList.toggle("hid",i>=step));
+  stage._apply=apply;apply();
+  stage.querySelectorAll(".fc").forEach(c=>{const f=()=>c.classList.toggle("flip");c.addEventListener("click",f);c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f();}});});
+  if(s.type==="quiz"){
+    const opts=stage.querySelectorAll(".opt"),fb=document.getElementById("fb");
+    opts.forEach(b=>b.addEventListener("click",()=>{
+      const i=+b.dataset.i,right=i===s.ans;
+      if(!(cur in results))results[cur]=right;
+      opts.forEach(o=>{o.disabled=true;if(+o.dataset.i===s.ans)o.classList.add("ok");});
+      if(!right)b.classList.add("no");
+      fb.hidden=false;fb.innerHTML=(right?"<b>Correct.</b> ":"<b>Not quite.</b> ")+esc(s.exp||"");
+    }));
+  }
+  if(s.type==="final"){const a=document.getElementById("again");if(a)a.addEventListener("click",()=>{results={};go(0,0);});}
+  document.getElementById("cnt").textContent=(cur+1)+" / "+S.length;
+  document.getElementById("bar").firstElementChild.style.width=((cur+1)/S.length*100)+"%";
+  document.querySelectorAll("#tocList a").forEach((a,i)=>a.classList.toggle("on",i===cur));
+  document.getElementById("bPrev").disabled=(cur===0&&step===0);
+  const last=cur===S.length-1&&step>=total;document.getElementById("bNext").disabled=last;
+}
+function go(i,st){cur=Math.max(0,Math.min(S.length-1,i));step=st||0;render();}
+function next(){if(step<total){step++;stage._apply();render2();}else if(cur<S.length-1)go(cur+1,0);}
+function prev(){if(step>0){step--;stage._apply();render2();}else if(cur>0){go(cur-1,0);const t=total;step=t;stage._apply();render2();}}
+function render2(){const last=cur===S.length-1&&step>=total;document.getElementById("bNext").disabled=last;document.getElementById("bPrev").disabled=(cur===0&&step===0);}
+async function init(){
+  if(!id){stage.innerHTML='<div class="slide"><p>No module selected. <a href="index.html">Go back</a>.</p></div>';return;}
+  try{
+    const man=await (await fetch("interactive/manifest.json")).json();
+    const e=man.find(m=>m.id===id);if(!e)throw new Error("Module not found");
+    D=await (await fetch(e.file)).json();
+  }catch(err){stage.innerHTML='<div class="slide"><p>Couldn\'t load this presentation ('+esc(err.message)+'). <a href="index.html">Go back</a>.</p></div>';return;}
+  document.title=D.title+" — Interactive";document.getElementById("ttl").textContent=D.title;
+  S=[{type:"title"},...D.slides,{type:"final"}];
+  document.getElementById("tocList").innerHTML=S.map((s,i)=>`<a data-i="${i}">${i+1}. ${esc(s.type==="title"?"Title":s.type==="final"?"Finish":s.title||"Slide")}</a>`).join("");
+  document.querySelectorAll("#tocList a").forEach(a=>a.addEventListener("click",()=>{go(+a.dataset.i,0);document.getElementById("toc").classList.remove("open");}));
+  go(0,0);
+}
+document.getElementById("bNext").addEventListener("click",next);
+document.getElementById("bPrev").addEventListener("click",prev);
+document.getElementById("bToc").addEventListener("click",()=>document.getElementById("toc").classList.add("open"));
+document.getElementById("toc").addEventListener("click",e=>{if(e.target.id==="toc")e.currentTarget.classList.remove("open");});
+document.getElementById("bFs").addEventListener("click",()=>{if(document.fullscreenElement)document.exitFullscreen();else document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen();});
+document.addEventListener("keydown",e=>{
+  const t=e.target.tagName;if(t==="BUTTON"&&(e.key===" "||e.key==="Enter"))return;
+  if(e.key==="ArrowRight"||e.key===" "||e.key==="PageDown"){e.preventDefault();next();}
+  else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();prev();}
+  else if(e.key==="Escape")document.getElementById("toc").classList.remove("open");
+});
+let x0=null;
+stage.addEventListener("touchstart",e=>{x0=e.touches[0].clientX;},{passive:true});
+stage.addEventListener("touchend",e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>70){dx<0?next():prev();}});
+init();
+})();
+</script>
+</body>
+</html>
